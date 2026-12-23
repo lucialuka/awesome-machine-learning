@@ -70,6 +70,7 @@ Further resources:
   - [Crystal](#crystal)
       - [General-Purpose Machine Learning](#crystal-general-purpose-machine-learning)
   - [CUDA PTX](#cuda-ptx)
+      - [Compilers](#cuda-ptx-compilers)
       - [Neurosymbolic AI](#cuda-ptx-neurosymbolic-ai)
   - [Elixir](#elixir)
       - [General-Purpose Machine Learning](#elixir-general-purpose-machine-learning)
@@ -428,6 +429,11 @@ Further resources:
 
 <a name="cuda-ptx"></a>
 ## CUDA PTX
+
+<a name="cuda-ptx-compilers"></a>
+#### Compilers
+
+* [OpenAssembler](https://github.com/lucialuka/OpenAssembler) - Compiler that lowers PTX, typed Python kernels, CUDA C/C++, and supported PyTorch repositories to NVIDIA SM80 SASS and cubins. Optional repository discovery uses a local policy or an LLM proposal that the compiler checks before code generation. The SM80 encoder uses instruction fields recovered by treating `ptxas` and `nvdisasm` as black-box oracles.
 
 <a name="cuda-ptx-neurosymbolic-ai"></a>
 #### Neurosymbolic AI
